@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Problem Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🌍 Global Problem Hub</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#fields">Fields</a>
+                <a href="#problems">Problems</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">THINK GLOBAL • SOLVE LOCAL</p>
+            <h1>Discover Problems.<br>
+                <span>Create Solutions.</span></h1>
+            <p class="hero-text">
+                Explore real-world challenges from different fields
+                and discover opportunities to make a difference.
+            </p>
+
+            <a href="#problems" class="explore-btn">
+                Explore Problems →
+            </a>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-box">
+            <h2 id="totalProblems">0</h2>
+            <p>Problem Statements</p>
+        </div>
+        <div class="stat-box">
+            <h2 id="totalFields">0</h2>
+            <p>Different Fields</p>
+        </div>
+        <div class="stat-box">
+            <h2>🌎</h2>
+            <p>Global Challenges</p>
+        </div>
+    </section>
+
+    <section class="field-section" id="fields">
+        <h2>Explore Different Fields</h2>
+        <p class="section-subtitle">
+            Choose a field to discover its real-world challenges.
+        </p>
+
+        <div class="field-container" id="fieldContainer"></div>
+    </section>
+
+    <section class="problem-section" id="problems">
+        <h2>Explore Problem Statements</h2>
+        <p class="section-subtitle">
+            Search and discover problems that need solutions.
+        </p>
+
+        <div class="search-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search problem statements..."
+            >
+            <select id="categoryFilter">
+                <option value="All">All Fields</option>
+            </select>
+        </div>
+
+        <div class="result-info" id="resultInfo"></div>
+
+        <div class="problem-container" id="problemContainer"></div>
+
+        <p id="noResults" class="no-results">
+            No problem statements found. Try another search!
+        </p>
+    </section>
+
+    <footer>
+        <h3>🌍 Global Problem Hub</h3>
+        <p>Connecting Ideas. Solving Problems. Building a Better World.</p>
+        <p class="copyright">
+            © 2026 Global Problem Hub | All Rights Reserved
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
